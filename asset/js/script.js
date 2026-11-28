@@ -989,3 +989,34 @@ if (sidebarToggle) {
     dashSidebar.classList.toggle('show');
   });
 }
+
+// ====== Promotional Popup Ad Logic (Shows ONLY on Page Reload / Refresh) ======
+function closePopupAd(event) {
+  const overlay = document.getElementById('popup-overlay');
+  if (overlay) {
+    overlay.classList.remove('show');
+    setTimeout(() => {
+      overlay.style.display = 'none';
+    }, 300);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  const popupOverlay = document.getElementById('popup-overlay');
+  
+  if (popupOverlay) {
+    // ব্রাউজারের নেভিগেশন টাইপ চেক করা হচ্ছে এটি রিলোড কি না
+    const navEntries = performance.getEntriesByType('navigation');
+    const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
+
+    // যদি ইউজার পেজ রিলোড বা রিফ্রেশ করে, শুধুমাত্র তখনই পপআপ আসবে
+    if (isReload) {
+      setTimeout(() => {
+        popupOverlay.style.display = 'flex';
+        setTimeout(() => {
+          popupOverlay.classList.add('show');
+        }, 50);
+      }, 1200); // পেজ রিলোড হওয়ার ১.২ সেকেন্ড পর পপআপ ভেসে উঠবে
+    }
+  }
+});
