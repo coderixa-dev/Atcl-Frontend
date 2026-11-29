@@ -1020,3 +1020,79 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 });
+
+
+
+// ====== Promotional Popup Ad Logic (Shows ONLY on Page Reload / Refresh) ======
+function closePopupAd(event) {
+  const overlay = document.getElementById('popup-overlay');
+  if (overlay) {
+    overlay.classList.remove('show');
+    setTimeout(() => {
+      overlay.style.display = 'none';
+    }, 300);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  const popupOverlay = document.getElementById('popup-overlay');
+  
+  if (popupOverlay) {
+    const navEntries = performance.getEntriesByType('navigation');
+    const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
+
+    if (isReload) {
+      setTimeout(() => {
+        popupOverlay.style.display = 'flex';
+        setTimeout(() => {
+          popupOverlay.classList.add('show');
+        }, 50);
+      }, 1200);
+    }
+  }
+});
+
+// ====== Inline Review Form Toggle & Submit Handler ======
+document.addEventListener('DOMContentLoaded', function () {
+  const toggleBtn = document.getElementById('toggleReviewFormBtn');
+  const closeBtn = document.getElementById('closeReviewFormBtn');
+  const reviewSection = document.getElementById('inlineReviewSection');
+  const simpleReviewForm = document.getElementById('simpleReviewForm');
+  const successMsg = document.getElementById('reviewSuccessMsg');
+
+  if (toggleBtn && reviewSection) {
+    toggleBtn.addEventListener('click', function () {
+      reviewSection.classList.toggle('d-none');
+      if (!reviewSection.classList.contains('d-none')) {
+        reviewSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  if (closeBtn && reviewSection) {
+    closeBtn.addEventListener('click', function () {
+      reviewSection.classList.add('d-none');
+    });
+  }
+
+  if (simpleReviewForm) {
+    simpleReviewForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      if (successMsg) {
+        successMsg.classList.remove('d-none');
+      }
+
+      simpleReviewForm.reset();
+
+      setTimeout(() => {
+        if (successMsg) {
+          successMsg.classList.add('d-none');
+        }
+        if (reviewSection) {
+          reviewSection.classList.add('d-none');
+        }
+      }, 3000);
+    });
+  }
+});
