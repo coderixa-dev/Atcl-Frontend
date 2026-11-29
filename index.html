@@ -57,11 +57,19 @@
             <i class="fa-solid fa-user-circle" style="font-size: 22px"></i>
           </a>
 
+
+
+          <!-- Header Matched Review Button (Desktop) -->
+          <button type="button" class="header-review-btn  d-xl-inline-flex" data-bs-toggle="modal"
+            data-bs-target="#reviewModal" aria-label="Write a Review">
+            <span class="review-icon-stack">
+              <i class="fa-solid fa-message"></i>
+            </span>
+          </button>
+
           <a href="request-quotation.html" class="btn btn-accent btn-sm-c d-none d-xxl-inline-block ms-2 text-nowrap">
             Request a Quote
           </a>
-
-
 
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
             aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
@@ -111,8 +119,7 @@
                         <a href="category.html">Auto Level &amp; Theodolite</a>
                         <a href="category.html">GNSS RTK System</a>
                         <a href="category.html">Digital Level</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -125,8 +132,7 @@
                         <a href="category.html">Lathe &amp; Milling Machines</a>
                         <a href="category.html">Hydraulic Press</a>
                         <a href="category.html">Material Testing Rigs</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -139,8 +145,7 @@
                         <a href="category.html">CNC Router</a>
                         <a href="category.html">CNC Laser Cutter</a>
                         <a href="category.html">CNC Plasma Table</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -153,8 +158,7 @@
                         <a href="category.html">Oscilloscopes &amp; DMMs</a>
                         <a href="category.html">Signal Generators</a>
                         <a href="category.html">Power Supplies</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
                   </div>
@@ -170,8 +174,7 @@
                         <a href="category.html">Robotic Arms</a>
                         <a href="category.html">IoT Development Kits</a>
                         <a href="category.html">AI Edge Computers</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -184,8 +187,7 @@
                         <a href="category.html">Solar Testing Kits</a>
                         <a href="category.html">Air Quality Monitors</a>
                         <a href="category.html">Water Analysis Meters</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -198,8 +200,7 @@
                         <a href="category.html">Multimeters &amp; Testers</a>
                         <a href="category.html">Thermal Imagers</a>
                         <a href="category.html">Vibration Analyzers</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -212,8 +213,7 @@
                         <a href="category.html">Spectrophotometers</a>
                         <a href="category.html">Refractometers</a>
                         <a href="category.html">Viscometers</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
                   </div>
@@ -229,8 +229,7 @@
                         <a href="category.html">Yarn Strength Testers</a>
                         <a href="category.html">Fabric Bursting Testers</a>
                         <a href="category.html">Crimp Testers</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -243,8 +242,7 @@
                         <a href="category.html">Spectrum Analyzers</a>
                         <a href="category.html">RF Trainers</a>
                         <a href="category.html">Fiber Optic Splicers</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -257,8 +255,7 @@
                         <a href="category.html">Engine Analyzers</a>
                         <a href="category.html">Brake Testers</a>
                         <a href="category.html">OBD Scanners</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
 
@@ -271,8 +268,7 @@
                         <a href="category.html">Enterprise Servers</a>
                         <a href="category.html">Network Switches</a>
                         <a href="category.html">Racks &amp; Accessories</a>
-                        <a href="category.html" class="mega-view-all">View All <i
-                            class="fa-solid fa-arrow-right"></i></a>
+
                       </div>
                     </div>
                   </div>
@@ -1015,6 +1011,18 @@
     </section>
     <!-- ========= Contact Section End ========= -->
 
+    <!-- ========= Promotional Popup Modal Start ========= -->
+    <div id="popup-overlay" class="popup-overlay" onclick="if(event.target===this)closePopupAd(event)">
+      <div id="popup-container" class="popup-container">
+        <button type="button" id="popup-close" class="popup-close-btn" aria-label="Close popup"
+          onclick="closePopupAd(event)">×</button>
+
+        <a id="popup-link" href="products.html" target="_blank" rel="noopener noreferrer">
+          <img src="./asset/images/popup.png" alt="Advertisement Banner" id="popup-image" class="popup-img-fluid">
+        </a>
+      </div>
+    </div>
+    <!-- ========= Promotional Popup Modal End ========= -->
 
   </main>
 
@@ -1169,6 +1177,66 @@
       </div>
     </div>
   </footer>
+
+
+  <!-- Review Submission Modal (Standardized) -->
+  <div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg" style="border-radius: var(--radius-lg); overflow: hidden;">
+
+        <!-- Modal Header -->
+        <div class="modal-header text-white px-4 py-3" style="background: var(--gradient-primary);">
+          <h5 class="modal-title d-flex align-items-center gap-2 fs-6 fw-semibold text-white" id="reviewModalLabel">
+            <i class="fa-solid fa-star text-warning"></i> Share Your Experience
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="modal-body p-4">
+          <form id="simpleReviewForm">
+            <div class="mb-3">
+              <label for="revName" class="form-label fw-semibold" style="font-size: 0.85rem;">Full Name *</label>
+              <input type="text" id="revName" class="form-control" placeholder="e.g. Engr. Kamal Hossain" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="revDesignation" class="form-label fw-semibold" style="font-size: 0.85rem;">Designation &amp;
+                Company *</label>
+              <input type="text" id="revDesignation" class="form-control" placeholder="e.g. Project Manager, Delta Ltd."
+                required>
+            </div>
+
+            <div class="mb-3">
+              <label for="revRating" class="form-label fw-semibold" style="font-size: 0.85rem;">Rating *</label>
+              <select id="revRating" class="form-select" required>
+                <option value="5">⭐⭐⭐⭐⭐ (5 / 5 Stars)</option>
+                <option value="4">⭐⭐⭐⭐ (4 / 5 Stars)</option>
+                <option value="3">⭐⭐⭐ (3 / 5 Stars)</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label for="revMessage" class="form-label fw-semibold" style="font-size: 0.85rem;">Your Review / Message
+                *</label>
+              <textarea id="revMessage" class="form-control" rows="3" placeholder="Write your review here..." required
+                style="min-height: 100px;"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent w-100 py-2 fw-semibold">Submit Review</button>
+          </form>
+
+          <!-- Success Alert Message -->
+          <div id="reviewSuccessMsg" class="alert alert-success mt-3 d-none text-center mb-0 py-2" role="alert"
+            style="font-size: 0.85rem;">
+            <i class="fa-solid fa-circle-check me-1"></i> Thank you! Your review has been submitted successfully.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
 
   <!-- Back to top -->
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
