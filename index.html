@@ -57,16 +57,6 @@
             <i class="fa-solid fa-user-circle" style="font-size: 22px"></i>
           </a>
 
-
-
-          <!-- Header Matched Review Button (Desktop) -->
-          <button type="button" class="header-review-btn  d-xl-inline-flex" data-bs-toggle="modal"
-            data-bs-target="#reviewModal" aria-label="Write a Review">
-            <span class="review-icon-stack">
-              <i class="fa-solid fa-message"></i>
-            </span>
-          </button>
-
           <a href="request-quotation.html" class="btn btn-accent btn-sm-c d-none d-xxl-inline-block ms-2 text-nowrap">
             Request a Quote
           </a>
@@ -85,17 +75,7 @@
               <a class="nav-link active" href="index.html">Home</a>
             </li>
 
-            <!-- Company dropdown -->
-            <li class="nav-item dropdown">
-              <span class="nav-link">About Us</span>
-              <button class="dropdown-caret d-lg-none" type="button" data-bs-toggle="dropdown" aria-expanded="false"
-                aria-label="Open Company menu"><i class="fa-solid fa-chevron-down"></i></button>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="company-profile.html">Company Profile</a></li>
-                <li><a class="dropdown-item" href="mission-vision.html">Mission &amp; Vision</a></li>
-                <li><a class="dropdown-item" href="careers.html">Careers</a></li>
-              </ul>
-            </li>
+
 
             <!-- Products Mega Menu with Interactive Sub-Categories -->
             <li class="nav-item dropdown mega">
@@ -298,7 +278,24 @@
             <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
             <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
             <!-- <li class="nav-item"><a class="nav-link" href="news.html">News &amp; Events</a></li> -->
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <!-- Company dropdown -->
+            <li class="nav-item dropdown">
+              <span class="nav-link">About Us</span>
+              <button class="dropdown-caret d-lg-none" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+                aria-label="Open Company menu"><i class="fa-solid fa-chevron-down"></i></button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="company-profile.html">Company Profile</a></li>
+                <li><a class="dropdown-item" href="mission-vision.html">Mission &amp; Vision</a></li>
+
+
+                <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+
+
 
             <!-- Shown only on mobile menu -->
             <li class="nav-item d-lg-none mt-3">
@@ -344,129 +341,44 @@
 
   <main>
 
-    <!-- ========= Hero Section Start ========= -->
-    <section class="hero-section">
+    <!-- ========= Full-Banner Hero Section Start ========= -->
+    <section class="hero-banner-section">
       <div class="swiper heroSwiper">
         <div class="swiper-wrapper">
+
           <!-- Slide 1 -->
-          <div class="swiper-slide hero-slide hero-bg-1">
-            <div class="container">
-              <div class="row align-items-center gy-5">
-                <div class="col-lg-6 hero-content">
-                  <span class="hero-tag anim a1"><i class="fa-solid fa-circle"></i>Trusted B2B Partner</span>
-                  <h1 class="anim a2">Smart Solutions for <span>Modern Industry</span></h1>
-                  <p class="anim a3">Industrial, laboratory and testing equipment from world-class brands, backed by
-                    local expertise and after-sales service.</p>
-                  <div class="hero-btns anim a4">
-                    <a href="products.html" class="btn btn-accent btn-lg-c">Explore Products <i
-                        class="fa-solid fa-arrow-right ms-2"></i></a>
-                    <a href="request-quotation.html" class="btn btn-glass btn-lg-c">Request a Quote</a>
-                  </div>
-                </div>
-                <div class="col-lg-6 d-none d-lg-block">
-                  <div class="hero-visual anim a3">
-                    <span class="ring ring-1"></span><span class="ring ring-2"></span>
-                    <div class="hero-core"><i class="fa-solid fa-industry"></i></div>
-                    <div class="glass-card gc-1">
-                      <span class="gc-icon"><i class="fa-solid fa-flask"></i></span>
-                      <div><strong>Analytical</strong><small>Lab-grade accuracy</small></div>
-                    </div>
-                    <div class="glass-card gc-2">
-                      <span class="gc-icon"><i class="fa-solid fa-gears"></i></span>
-                      <div><strong>1,000+ Products</strong><small>Ready to inquire</small></div>
-                    </div>
-                    <div class="glass-card gc-3">
-                      <span class="gc-icon"><i class="fa-solid fa-shield-halved"></i></span>
-                      <div><strong>Certified</strong><small>Quality assured</small></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="swiper-slide">
+            <a href="products.html" class="hero-banner-link">
+              <img src="asset/images/hero_banner_1.jpeg" alt="Total Surveying & Geospatial Solutions"
+                class="hero-banner-img">
+            </a>
           </div>
+
           <!-- Slide 2 -->
-          <div class="swiper-slide hero-slide hero-bg-2">
-            <div class="container">
-              <div class="row align-items-center gy-5">
-                <div class="col-lg-6 hero-content">
-                  <span class="hero-tag anim a1"><i class="fa-solid fa-circle"></i>Life Science & Healthcare</span>
-                  <h1 class="anim a2">Precision Instruments You Can <span>Rely On</span></h1>
-                  <p class="anim a3">From microscopes to chromatography systems, find the right instrument for your lab,
-                    hospital or factory.</p>
-                  <div class="hero-btns anim a4">
-                    <a href="products.html" class="btn btn-accent btn-lg-c">Explore Products <i
-                        class="fa-solid fa-arrow-right ms-2"></i></a>
-                    <a href="request-quotation.html" class="btn btn-glass btn-lg-c">Request a Quote</a>
-                  </div>
-                </div>
-                <div class="col-lg-6 d-none d-lg-block">
-                  <div class="hero-visual anim a3">
-                    <span class="ring ring-1"></span><span class="ring ring-2"></span>
-                    <div class="hero-core"><i class="fa-solid fa-microscope"></i></div>
-                    <div class="glass-card gc-1">
-                      <span class="gc-icon"><i class="fa-solid fa-microscope"></i></span>
-                      <div><strong>Life Science</strong><small>Research ready</small></div>
-                    </div>
-                    <div class="glass-card gc-2">
-                      <span class="gc-icon"><i class="fa-solid fa-heart-pulse"></i></span>
-                      <div><strong>Healthcare</strong><small>Clinical grade</small></div>
-                    </div>
-                    <div class="glass-card gc-3">
-                      <span class="gc-icon"><i class="fa-solid fa-award"></i></span>
-                      <div><strong>Top Brands</strong><small>Authorized partner</small></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="swiper-slide">
+            <a href="services.html" class="hero-banner-link">
+              <img src="asset/images/heror_banner_2.jpeg" alt="Technical Training, Lab Setup & Service Solutions"
+                class="hero-banner-img">
+            </a>
           </div>
+
           <!-- Slide 3 -->
-          <div class="swiper-slide hero-slide hero-bg-3">
-            <div class="container">
-              <div class="row align-items-center gy-5">
-                <div class="col-lg-6 hero-content">
-                  <span class="hero-tag anim a1"><i class="fa-solid fa-circle"></i>Fast Quotation</span>
-                  <h1 class="anim a2">Build Your List and <span>Request a Quote</span></h1>
-                  <p class="anim a3">Add the products you need to your inquiry list and send one request. Our team
-                    replies with a tailored quotation.</p>
-                  <div class="hero-btns anim a4">
-                    <a href="products.html" class="btn btn-accent btn-lg-c">Explore Products <i
-                        class="fa-solid fa-arrow-right ms-2"></i></a>
-                    <a href="request-quotation.html" class="btn btn-glass btn-lg-c">Request a Quote</a>
-                  </div>
-                </div>
-                <div class="col-lg-6 d-none d-lg-block">
-                  <div class="hero-visual anim a3">
-                    <span class="ring ring-1"></span><span class="ring ring-2"></span>
-                    <div class="hero-core"><i class="fa-solid fa-clipboard-list"></i></div>
-                    <div class="glass-card gc-1">
-                      <span class="gc-icon"><i class="fa-solid fa-cart-plus"></i></span>
-                      <div><strong>Add Products</strong><small>One click</small></div>
-                    </div>
-                    <div class="glass-card gc-2">
-                      <span class="gc-icon"><i class="fa-solid fa-paper-plane"></i></span>
-                      <div><strong>Send Inquiry</strong><small>In minutes</small></div>
-                    </div>
-                    <div class="glass-card gc-3">
-                      <span class="gc-icon"><i class="fa-solid fa-file-invoice"></i></span>
-                      <div><strong>Get Quotation</strong><small>Tailored for you</small></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="swiper-slide">
+            <a href="products.html" class="hero-banner-link">
+              <img src="asset/images/hero_banner_3.jpeg" alt="Smarter Collaboration for Education & Business"
+                class="hero-banner-img">
+            </a>
           </div>
+
         </div>
+
+        <!-- Pagination & Navigation -->
         <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev hero-arrow d-none d-lg-flex"></div>
-        <div class="swiper-button-next hero-arrow d-none d-lg-flex"></div>
+        <div class="swiper-button-prev hero-arrow d-none d-md-flex"></div>
+        <div class="swiper-button-next hero-arrow d-none d-md-flex"></div>
       </div>
-
-
     </section>
-    <!-- ========= Hero Section End ========= -->
-
-
+    <!-- ========= Full-Banner Hero Section End ========= -->
 
     <!-- ========= Services grid ========= -->
     <section class="section">
@@ -614,7 +526,7 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">Japan • Analytical</span>
                   <h6>Topcon</h6>
-                  <p>Precision surveying instruments and optical measurement tools.</p>
+
                 </div>
               </a>
             </div>
@@ -628,7 +540,6 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">Japan • Surveying</span>
                   <h6>Sokkia</h6>
-                  <p>Advanced GNSS RTK systems, total stations and digital levels.</p>
                 </div>
               </a>
             </div>
@@ -642,7 +553,6 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">Asia • Mapping</span>
                   <h6>Kolida</h6>
-                  <p>High-performance mapping and GIS data collection instruments.</p>
                 </div>
               </a>
             </div>
@@ -656,7 +566,6 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">Japan • Accessories</span>
                   <h6>Myzox</h6>
-                  <p>Durable survey accessories, measuring tapes and leveling staffs.</p>
                 </div>
               </a>
             </div>
@@ -670,7 +579,6 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">USA • Navigation</span>
                   <h6>Garmin</h6>
-                  <p>Global positioning handhelds and marine navigation electronics.</p>
                 </div>
               </a>
             </div>
@@ -684,7 +592,6 @@
                 <div class="brand-card-info">
                   <span class="brand-origin">USA • Hydrographic</span>
                   <h6>CEE Hydrosystem</h6>
-                  <p>Portable single-beam echosounders and bathymetric survey tools.</p>
                 </div>
               </a>
             </div>
@@ -761,6 +668,7 @@
 
 
 
+
     <!-- ========= Testimonials Section Start ========= -->
     <section class="section testimonial-section bg-light-c" id="testimonials">
       <div class="container">
@@ -771,7 +679,13 @@
             <h2 class="mb-0">What Our Clients <span class="text-accent">Say About Us</span></h2>
           </div>
           <div class="col-lg-5">
-            <div class="testi-head-right">
+            <div class="testi-head-right d-flex flex-wrap align-items-center justify-content-lg-end gap-3">
+
+              <!-- Review Toggle Button Inside Testimonials Section -->
+              <button type="button" class="btn btn-outline-main btn-sm-c fw-semibold" id="toggleReviewFormBtn">
+                <i class="fa-solid fa-pen-nib me-2"></i> Write a Review
+              </button>
+
               <div class="testi-rating">
                 <strong>4.9<small>/5</small></strong>
                 <span><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
@@ -787,6 +701,83 @@
             </div>
           </div>
         </div>
+
+        <!-- Inline Review Section (Hidden by Default) -->
+        <section class="section pt-0 pb-4 d-none" id="inlineReviewSection">
+          <div class="row justify-content-center">
+            <div class="col-lg-12">
+              <div class="review-inline-card p-4 p-md-5">
+
+                <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom">
+                  <div class="d-flex align-items-center gap-3">
+                    <span class="review-head-icon">
+                      <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                      <h4 class="mb-1 fs-5 fw-bold text-dark">Share Your Experience</h4>
+                      <p class="mb-0 text-muted" style="font-size: 0.85rem;">We value your feedback to improve our
+                        services.</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-close" id="closeReviewFormBtn" aria-label="Close"></button>
+                </div>
+
+                <form id="simpleReviewForm">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="revName" class="form-label fw-semibold" style="font-size: 0.85rem;">Full Name
+                        *</label>
+                      <input type="text" id="revName" class="form-control" placeholder="e.g. Engr. Kamal Hossain"
+                        required>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="revDesignation" class="form-label fw-semibold" style="font-size: 0.85rem;">Designation
+                        &amp; Company *</label>
+                      <input type="text" id="revDesignation" class="form-control"
+                        placeholder="e.g. Project Manager, Delta Ltd." required>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="revRating" class="form-label fw-semibold" style="font-size: 0.85rem;">Rating *</label>
+                      <select id="revRating" class="form-select" required>
+                        <option value="5" selected>⭐⭐⭐⭐⭐ (5 / 5 Stars)</option>
+                        <option value="4">⭐⭐⭐⭐ (4 / 5 Stars)</option>
+                        <option value="3">⭐⭐⭐ (3 / 5 Stars)</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="revImage" class="form-label fw-semibold" style="font-size: 0.85rem;">Upload Photo /
+                        Logo</label>
+                      <input type="file" id="revImage" class="form-control" accept="image/*">
+                    </div>
+
+                    <div class="col-12">
+                      <label for="revMessage" class="form-label fw-semibold" style="font-size: 0.85rem;">Your Review /
+                        Message *</label>
+                      <textarea id="revMessage" class="form-control" rows="4" placeholder="Write detailed feedback..."
+                        required></textarea>
+                    </div>
+
+                    <div class="col-12 mt-4 text-end">
+                      <button type="submit" class="btn btn-accent px-4 py-2.5 fw-semibold w-100 w-md-auto">
+                        <i class="fa-solid fa-paper-plane me-2"></i> Submit Feedback
+                      </button>
+                    </div>
+                  </div>
+                </form>
+
+                <div id="reviewSuccessMsg" class="alert alert-success mt-3 d-none text-center mb-0 py-2.5 shadow-sm"
+                  role="alert" style="font-size: 0.9rem; border-radius: var(--radius-sm);">
+                  <i class="fa-solid fa-circle-check me-2"></i> Thank you! Your review has been submitted successfully.
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Inline Review Section End -->
 
         <div class="swiper testimonialSwiper">
           <div class="swiper-wrapper">
@@ -1086,6 +1077,26 @@
               </div>
             </div>
 
+            <!-- ISO Certified -->
+            <div class="iso-certified text-center">
+              <h6 class="text-white mb-2" style="font-size: 16px; font-weight: 600;">ISO Certified</h6>
+              <div class="images bg-white p-1 rounded" style="display:inline-block;">
+                <img src="asset/images/ISO.jpeg" alt="ISO 27001:2022" title="ISO 27001:2022 Certified"
+                  style="height: 45px; width: auto; object-fit: contain;">
+              </div>
+            </div>
+
+            <!-- Members Of -->
+            <div class="members text-center">
+              <h6 class="text-white mb-2" style="font-size: 16px; font-weight: 600;">Members Of</h6>
+              <div class="images bg-white p-1 rounded" style="display:inline-block;">
+                <img src="asset/images/member.jpg" alt="BCS" title="BCS"
+                  style="height: 45px; width: auto; object-fit: contain;">
+              </div>
+            </div>
+
+
+
           </div>
         </div>
 
@@ -1179,63 +1190,6 @@
   </footer>
 
 
-  <!-- Review Submission Modal (Standardized) -->
-  <div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content border-0 shadow-lg" style="border-radius: var(--radius-lg); overflow: hidden;">
-
-        <!-- Modal Header -->
-        <div class="modal-header text-white px-4 py-3" style="background: var(--gradient-primary);">
-          <h5 class="modal-title d-flex align-items-center gap-2 fs-6 fw-semibold text-white" id="reviewModalLabel">
-            <i class="fa-solid fa-star text-warning"></i> Share Your Experience
-          </h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-
-        <!-- Modal Body -->
-        <div class="modal-body p-4">
-          <form id="simpleReviewForm">
-            <div class="mb-3">
-              <label for="revName" class="form-label fw-semibold" style="font-size: 0.85rem;">Full Name *</label>
-              <input type="text" id="revName" class="form-control" placeholder="e.g. Engr. Kamal Hossain" required>
-            </div>
-
-            <div class="mb-3">
-              <label for="revDesignation" class="form-label fw-semibold" style="font-size: 0.85rem;">Designation &amp;
-                Company *</label>
-              <input type="text" id="revDesignation" class="form-control" placeholder="e.g. Project Manager, Delta Ltd."
-                required>
-            </div>
-
-            <div class="mb-3">
-              <label for="revRating" class="form-label fw-semibold" style="font-size: 0.85rem;">Rating *</label>
-              <select id="revRating" class="form-select" required>
-                <option value="5">⭐⭐⭐⭐⭐ (5 / 5 Stars)</option>
-                <option value="4">⭐⭐⭐⭐ (4 / 5 Stars)</option>
-                <option value="3">⭐⭐⭐ (3 / 5 Stars)</option>
-              </select>
-            </div>
-
-            <div class="mb-4">
-              <label for="revMessage" class="form-label fw-semibold" style="font-size: 0.85rem;">Your Review / Message
-                *</label>
-              <textarea id="revMessage" class="form-control" rows="3" placeholder="Write your review here..." required
-                style="min-height: 100px;"></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-accent w-100 py-2 fw-semibold">Submit Review</button>
-          </form>
-
-          <!-- Success Alert Message -->
-          <div id="reviewSuccessMsg" class="alert alert-success mt-3 d-none text-center mb-0 py-2" role="alert"
-            style="font-size: 0.85rem;">
-            <i class="fa-solid fa-circle-check me-1"></i> Thank you! Your review has been submitted successfully.
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
 
 
   <!-- Back to top -->
