@@ -3748,7 +3748,7 @@ Brands Page
 }
 
 .brand-logo img {
-    max-height: 70px;
+    max-height: 110px;
     width: auto;
     /* filter: grayscale(1); */
     opacity: .75;
@@ -10842,9 +10842,9 @@ News Details Page
 
 .home-brand-card img {
     max-height: 80px;
-    max-width: 90%;
-    width: auto;
-    object-fit: contain;
+    width: 70%;
+
+    /* object-fit: cover; */
     filter: grayscale(30%);
     opacity: 0.9;
     transition: all 0.35s ease;
@@ -11671,105 +11671,107 @@ News Details Page
 }
 
 
- /* My Inquiries Page Specific Styling */
-    .inquiry-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
+/* My Inquiries Page Specific Styling */
+.inquiry-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
 
-    .search-filter-box {
-      position: relative;
-      max-width: 300px;
-      flex: 1;
-    }
+.search-filter-box {
+    position: relative;
+    max-width: 300px;
+    flex: 1;
+}
 
-    .search-filter-box i {
-      position: absolute;
-      top: 50%;
-      left: 14px;
-      transform: translateY(-50%);
-      color: var(--muted-color);
-      font-size: 0.85rem;
-    }
+.search-filter-box i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: var(--muted-color);
+    font-size: 0.85rem;
+}
 
-    .search-filter-box input {
-      height: 40px;
-      padding-left: 38px;
-      font-size: 0.88rem;
-      border-radius: var(--radius-pill);
-      background: var(--white-color);
-      border: 1px solid var(--border-color);
-    }
+.search-filter-box input {
+    height: 40px;
+    padding-left: 38px;
+    font-size: 0.88rem;
+    border-radius: var(--radius-pill);
+    background: var(--white-color);
+    border: 1px solid var(--border-color);
+}
 
-    .search-filter-box input:focus {
-      border-color: var(--accent-color);
-      box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
-    }
+.search-filter-box input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
+}
 
-    .filter-pills {
-      display: flex;
-      gap: 8px;
-    }
+.filter-pills {
+    display: flex;
+    gap: 8px;
+}
 
-    .filter-pill {
-      padding: 6px 16px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--text-color);
-      background: var(--white-color);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-pill);
-      cursor: pointer;
-      transition: var(--transition);
-    }
+.filter-pill {
+    padding: 6px 16px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text-color);
+    background: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: var(--transition);
+}
 
-    .filter-pill:hover, .filter-pill.active {
-      color: var(--white-color);
-      background: var(--primary-color);
-      border-color: var(--primary-color);
-    }
+.filter-pill:hover,
+.filter-pill.active {
+    color: var(--white-color);
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+}
 
-    .table-custom img {
-      width: 40px;
-      height: 40px;
-      object-fit: cover;
-      border-radius: var(--radius-sm);
-      background: var(--bg-light);
-    }
+.table-custom img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    background: var(--bg-light);
+}
 
-    .btn-action {
-      width: 32px;
-      height: 32px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: var(--bg-light);
-      color: var(--primary-color);
-      border: 1px solid var(--border-color);
-      font-size: 0.82rem;
-      transition: var(--transition);
-    }
+.btn-action {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--bg-light);
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    font-size: 0.82rem;
+    transition: var(--transition);
+}
 
-    .btn-action:hover {
-      background: var(--accent-color);
-      color: var(--white-color);
-      border-color: var(--accent-color);
-    }
+.btn-action:hover {
+    background: var(--accent-color);
+    color: var(--white-color);
+    border-color: var(--accent-color);
+}
 
 
-    /* =========================================================
+/* =========================================================
    Standard Promotional Popup Modal Styles
    ========================================================= */
 .popup-overlay {
     position: fixed;
     inset: 0;
     z-index: 99999;
-    display: none; /* ডিফল্টভাবে হাইড থাকবে */
+    display: none;
+    /* ডিফল্টভাবে হাইড থাকবে */
     align-items: center;
     justify-content: center;
     padding: 16px;
@@ -11786,7 +11788,8 @@ News Details Page
 .popup-container {
     position: relative;
     width: 100%;
-    max-width: 460px; /* পপআপ বক্সের স্ট্যান্ডার্ড সাইজ */
+    max-width: 460px;
+    /* পপআপ বক্সের স্ট্যান্ডার্ড সাইজ */
     background: var(--white-color);
     border-radius: var(--radius-lg);
     overflow: hidden;
@@ -11869,8 +11872,10 @@ News Details Page
 .popup-container {
     position: relative;
     width: 100%;
-    max-width: 650px; /* পপআপ বক্সের স্ট্যান্ডার্ড সাইজ */
-    background: transparent; /* ব্যাকগ্রাউন্ড ট্রান্সপারেন্ট করা হলো যাতে লোগো/ব্যানার ফুল কভার করে */
+    max-width: 650px;
+    /* পপআপ বক্সের স্ট্যান্ডার্ড সাইজ */
+    background: transparent;
+    /* ব্যাকগ্রাউন্ড ট্রান্সপারেন্ট করা হলো যাতে লোগো/ব্যানার ফুল কভার করে */
     border-radius: var(--radius-lg);
     overflow: hidden;
     box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
@@ -11976,7 +11981,7 @@ News Details Page
     border-bottom: none;
 }
 
-#reviewModal .form-control, 
+#reviewModal .form-control,
 #reviewModal .form-select {
     padding: 10px 14px;
     font-size: 0.9rem;
@@ -11985,7 +11990,7 @@ News Details Page
     background-color: var(--bg-light);
 }
 
-#reviewModal .form-control:focus, 
+#reviewModal .form-control:focus,
 #reviewModal .form-select:focus {
     background-color: var(--white-color);
     border-color: var(--accent-color);
@@ -12029,8 +12034,15 @@ News Details Page
 }
 
 @keyframes pulseStar {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.25); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
 }
 
 .header-review-btn:hover {
@@ -12045,7 +12057,7 @@ News Details Page
     color: var(--accent-color);
 }
 
-marquee{
+marquee {
     font-size: 18px;
     padding: 5px 0px;
 }
@@ -12069,6 +12081,7 @@ marquee{
         opacity: 0;
         transform: translateY(-15px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -12131,6 +12144,7 @@ marquee{
 }
 
 @media (max-width: 767.98px) {
+
     .review-card-head,
     .review-card-body {
         padding: 20px;
@@ -12191,5 +12205,52 @@ marquee{
 
     .hero-banner-section .swiper-pagination-bullet-active {
         width: 20px;
+    }
+}
+
+
+/* =========================================================
+   Ultra-Soft & Light Translucent Mega Menu Dropdown
+   ========================================================= */
+@media (min-width: 992px) {
+    .header .dropdown-menu.mega-menu {
+        background: rgba(255, 255, 255, 0.75) !important; /* অপাসিটি কমিয়ে আরও হালকা করা হলো */
+        backdrop-filter: blur(6px) !important; /* সফট ব্লার ইফেক্ট */
+        -webkit-backdrop-filter: blur(6px) !important;
+        border: 1px solid rgba(226, 232, 240, 0.5) !important;
+        box-shadow: 0 15px 35px rgba(7, 25, 45, 0.1) !important;
+    }
+
+    /* ভেতরের কলাম ও আইটেমগুলোর ডিফল্ট ব্যাকগ্রাউন্ড ট্রান্সপারেন্ট রাখা */
+    .header .dropdown-menu.mega-menu .row,
+    .header .dropdown-menu.mega-menu [class*="col-lg-"],
+    .mega-category-item {
+        background: transparent !important;
+    }
+
+    .mega-cat-title {
+        color: var(--heading-color) !important;
+        background: transparent !important;
+        text-shadow: none !important;
+    }
+
+    .mega-cat-title:hover {
+        background: rgba(20, 184, 166, 0.1) !important;
+        color: var(--accent-dark) !important;
+    }
+
+    .mega-sub-menu {
+        background: transparent !important;
+        border-left: 2px solid var(--accent-color);
+        padding-left: 12px;
+    }
+
+    .mega-sub-menu a {
+        color: var(--text-color) !important;
+    }
+
+    .mega-sub-menu a:hover {
+        color: var(--accent-dark) !important;
+        background: rgba(20, 184, 166, 0.08) !important;
     }
 }
