@@ -3748,7 +3748,7 @@ Brands Page
 }
 
 .brand-logo img {
-    max-height: 70px;
+    max-height: 110px;
     width: auto;
     /* filter: grayscale(1); */
     opacity: .75;
