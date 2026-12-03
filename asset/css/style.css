@@ -12254,3 +12254,51 @@ marquee {
         background: rgba(20, 184, 166, 0.08) !important;
     }
 }
+
+
+/* =========================================================
+   Exact RevolutionTech Brand Slider Style
+   ========================================================= */
+.partner-item {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 10px;
+    padding: 12px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.partner-item:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+    border-color: rgba(20, 184, 166, 0.3);
+}
+
+.partner-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.partner-link img {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.partner-item:hover .partner-link img {
+    transform: scale(1.05);
+}
+
+/* Smooth Continuous Marquee Transition for Brand Slider */
+.brandSlider .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
