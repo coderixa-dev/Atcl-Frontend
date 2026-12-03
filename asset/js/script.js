@@ -951,33 +951,6 @@ document.querySelectorAll('.mega-cat-title').forEach(title => {
 
 
 
-// ====== Home Brand Slider Initialization ======
-if (document.querySelector('.brandSlider')) {
-  new Swiper('.brandSlider', {
-    slidesPerView: 1,
-    spaceBetween: 20,
-    loop: true,
-    speed: 700,
-    autoplay: {
-      delay: 3000,
-      disableOnInteraction: false,
-      pauseOnMouseEnter: true,
-    },
-    navigation: {
-      nextEl: '.brand-next',
-      prevEl: '.brand-prev',
-    },
-    pagination: {
-      el: '.brand-pagination',
-      clickable: true,
-    },
-    breakpoints: {
-      576: { slidesPerView: 2, spaceBetween: 20 },
-      992: { slidesPerView: 3, spaceBetween: 24 },
-      1200: { slidesPerView: 4, spaceBetween: 24 }
-    }
-  });
-}
 
 
 
@@ -1003,7 +976,7 @@ function closePopupAd(event) {
 
 document.addEventListener('DOMContentLoaded', function () {
   const popupOverlay = document.getElementById('popup-overlay');
-  
+
   if (popupOverlay) {
     // ব্রাউজারের নেভিগেশন টাইপ চেক করা হচ্ছে এটি রিলোড কি না
     const navEntries = performance.getEntriesByType('navigation');
@@ -1022,6 +995,68 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 
+// RevolutionTech Marquee Brand Slider (Instant Start & Instant Hover Pause)
+if (document.querySelector('.brandSlider')) {
+  const brandSwiper = new Swiper('.brandSlider', {
+    slidesPerView: 2,
+    spaceBetween: 15,
+    loop: true,
+    speed: 2200, // ধীর ও মসৃণ অবিরাম স্ক্রোল স্পিড
+    freeMode: {
+      enabled: true,
+      momentum: false,
+    },
+    autoplay: {
+      delay: 0, // কোনো বিরতি বা ডিলে ছাড়া চলবে
+      disableOnInteraction: false,
+      pauseOnMouseEnter: false,
+      waitForTransition: true, // প্রতিটি স্লাইড শেষ হওয়ার পর পরের স্লাইড চলবে
+    },
+    breakpoints: {
+      480: { slidesPerView: 3, spaceBetween: 15 },
+      768: { slidesPerView: 4, spaceBetween: 15 },
+      992: { slidesPerView: 5, spaceBetween: 15 },
+      1400: { slidesPerView: 5, spaceBetween: 15 }
+    }
+  });
+
+  // কার্ডে মাউস নেওয়া মাত্র সাথে সাথে ইনস্ট্যান্ট থেমে যাবে
+  const brandSliderEl = document.querySelector('.brandSlider');
+  if (brandSliderEl) {
+    brandSliderEl.addEventListener('mouseenter', () => {
+      if (brandSwiper.autoplay) {
+        brandSwiper.autoplay.stop();
+      }
+      brandSwiper.setTransition(0);
+      brandSwiper.setTranslate(brandSwiper.getTranslate());
+      brandSwiper.animating = false;
+    });
+
+    // মাউস সরিয়ে নিলে সাথে সাথে কোনো ডিলে ছাড়াই আবার চলতে শুরু করবে
+    brandSliderEl.addEventListener('mouseleave', () => {
+      if (!brandSwiper.autoplay) return;
+
+      const currentTranslate = brandSwiper.getTranslate();
+      const targetIndex = brandSwiper.activeIndex;
+      const targetGrid = brandSwiper.slidesGrid[targetIndex];
+      const remaining = typeof targetGrid === 'number'
+        ? Math.abs(-targetGrid - currentTranslate)
+        : 0;
+
+      brandSwiper.autoplay.start();
+
+      if (remaining > 5) {
+        const prevGrid = brandSwiper.slidesGrid[targetIndex - 1] ?? 0;
+        const step = Math.abs(targetGrid - prevGrid) || 200;
+        const remainingSpeed = Math.max(50, Math.round((remaining / step) * 6000));
+        brandSwiper.slideTo(targetIndex, remainingSpeed, true);
+      } else {
+        brandSwiper.slideNext(6000, true, true);
+      }
+    });
+  }
+}
+
 
 // ====== Promotional Popup Ad Logic (Shows ONLY on Page Reload / Refresh) ======
 function closePopupAd(event) {
@@ -1036,7 +1071,7 @@ function closePopupAd(event) {
 
 document.addEventListener('DOMContentLoaded', function () {
   const popupOverlay = document.getElementById('popup-overlay');
-  
+
   if (popupOverlay) {
     const navEntries = performance.getEntriesByType('navigation');
     const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
@@ -1096,3 +1131,5 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 });
+
+
