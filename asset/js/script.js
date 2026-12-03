@@ -1010,7 +1010,7 @@ if (document.querySelector('.brandSlider')) {
       delay: 0, // কোনো বিরতি বা ডিলে ছাড়া চলবে
       disableOnInteraction: false,
       pauseOnMouseEnter: false,
-      waitForTransition: false, // পেজ লোড হওয়া মাত্র সাথে সাথে স্টার্ট হবে
+      waitForTransition: true, // প্রতিটি স্লাইড শেষ হওয়ার পর পরের স্লাইড চলবে
     },
     breakpoints: {
       480: { slidesPerView: 3, spaceBetween: 15 },
@@ -1045,10 +1045,10 @@ if (document.querySelector('.brandSlider')) {
 
       brandSwiper.autoplay.start();
 
-      if (remaining > 1) {
+      if (remaining > 5) {
         const prevGrid = brandSwiper.slidesGrid[targetIndex - 1] ?? 0;
         const step = Math.abs(targetGrid - prevGrid) || 200;
-        const remainingSpeed = Math.max(16, Math.round((remaining / step) * 6000));
+        const remainingSpeed = Math.max(50, Math.round((remaining / step) * 6000));
         brandSwiper.slideTo(targetIndex, remainingSpeed, true);
       } else {
         brandSwiper.slideNext(6000, true, true);
